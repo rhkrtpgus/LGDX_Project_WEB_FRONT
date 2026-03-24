@@ -1,0 +1,15 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="84" fill="#101014"/>
+  <text
+    x="256"
+    y="290"
+    text-anchor="middle"
+    fill="#E50914"
+    font-size="98"
+    font-weight="900"
+    font-family="Arial Black, Arial, Helvetica, sans-serif"
+    letter-spacing="-4"
+  >
+    NETFLIX
+  </text>
+</svg>

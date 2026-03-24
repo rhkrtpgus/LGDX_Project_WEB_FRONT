@@ -1,0 +1,26 @@
+<svg width="1024" height="512" viewBox="0 0 1024 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>LG Smart TV</title>
+  <rect width="1024" height="512" fill="#090b16"/>
+  <text
+    x="26"
+    y="322"
+    fill="white"
+    font-family="'Arial Black', 'Segoe UI', Arial, sans-serif"
+    font-size="160"
+    font-weight="900"
+    letter-spacing="-5"
+  >
+    LG
+  </text>
+  <text
+    x="274"
+    y="322"
+    fill="white"
+    font-family="'Arial Black', 'Segoe UI', Arial, sans-serif"
+    font-size="136"
+    font-weight="900"
+    letter-spacing="2"
+  >
+    SMART TV
+  </text>
+</svg>
